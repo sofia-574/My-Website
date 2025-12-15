@@ -1,0 +1,119 @@
+/* 🌸 GLOBAL STYLES */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffe6f2; /* light pink background */
+    color: #333;
+}
+
+/* 🌸 NAVIGATION BAR */
+.navbar {
+    background-color: #ff80bf; /* medium pink */
+    padding: 10px 0;
+    border-bottom: 4px solid #ff4da6;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #ff4da6;
+}
+
+/* 🌸 CARD SECTIONS (Used on Home Page) */
+.section-card {
+    background: white;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 3px solid #ff99cc;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* 🌸 ABOUT ME PAGE */
+.about-container {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.about-section {
+    background: white;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 15px;
+    border: 3px solid #ff99cc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* 🌸 HEADERS */
+h1, h2 {
+    color: #cc0066;
+    font-weight: bold;
+}
+
+/* 🌸 PARAGRAPHS */
+p, li {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* 🌸 RESUME PAGE STYLING */
+.resume-container {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.resume-section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 3px solid #ff99cc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.resume-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.resume-section li {
+    padding: 6px 0;
+}
+
+
+/* CUSTOM PAGE — CENTER EVERYTHING */
+.custom-page {
+    text-align: center;        /* centers all text */
+    max-width: 800px;          /* keeps the text readable */
+    margin: 0 auto;            /* centers the whole section */
+    padding: 20px;
+}
+
+/* Center bullet points as well */
+.custom-page ul {
+    list-style-position: inside;   /* moves bullets closer to text */
+    padding: 0;
+    margin: 0 auto;
+    text-align: center;
+}
